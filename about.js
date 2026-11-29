@@ -1,11 +1,11 @@
-// about.js: scripts for the about page
+// about page
 
-// Keeps the footer year current.
+// footer year.
 const yearEl = document.getElementById("year");
 if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-// Typewriter title: "Games Are Art." stays still, the rest types in and out
-// in a loop while its color fades through the rainbow.
+// Typewriter text
+// Rainbow text
 const typedEl = document.getElementById("typed");
 const restEl = document.getElementById("rest");
 const cursorEl = document.getElementById("cursor");
@@ -39,7 +39,7 @@ if (typedEl && restEl && cursorEl && !reduceMotion) {
     setTimeout(step, delay);
   }
 
-  // Rainbow: the hue slowly rotates through every color, so the color fades smoothly.
+  // Rainbow fade in and out loop
   const RAINBOW_PERIOD = 6000;   // ms for one full trip around the color wheel
   function rainbow(time) {
     const hue = (time / RAINBOW_PERIOD * 360) % 360;
