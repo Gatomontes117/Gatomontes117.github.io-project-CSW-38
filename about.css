@@ -14,7 +14,6 @@ main > section:not(.hero){max-width:1100px;margin:0 auto;padding:2.5rem 1.5rem}
   .article{grid-template-columns:1fr;gap:1.25rem}
 }
 
-/* Typewriter + rainbow title */
 .hero h1 .still{color:var(--yellow)}
 .hero h1 #rest{visibility:hidden}
 .hero h1 .cursor{display:inline-block;width:0;height:.9em;border-left:.06em solid currentColor;
