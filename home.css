@@ -1,0 +1,16 @@
+.banner{min-height:70vh;display:grid;place-items:center;text-align:center;padding:2rem;
+  background:linear-gradient(rgba(0,0,20,.35),rgba(0,0,20,.35)),url("../images/banner.jpg") center/cover,
+  linear-gradient(135deg,#0a1650,#7a1f1f)}
+.banner h1{color:var(--yellow);font-size:clamp(3rem,10vw,8rem);margin:0;max-width:10ch}
+
+.petition{display:grid;grid-template-columns:1fr 1fr;background:var(--soft);align-items:stretch}
+.petition-text{padding:3rem 2rem;display:flex;flex-direction:column;gap:1.5rem;align-items:center;text-align:center}
+.petition-text h2{color:var(--blue);font-style:italic;font-size:clamp(2rem,4vw,3.2rem);margin:0}
+.support-label{font-family:var(--display);font-size:1.3rem;margin:1rem 0 0}
+.logo-box{width:100%;max-width:640px;aspect-ratio:16/9;background:var(--petition);display:grid;place-items:center;color:#fff}
+.logo-box span{font-size:clamp(1.5rem,3vw,2.4rem)}
+.petition-img{width:100%;height:100%;object-fit:cover;background:#222;min-height:320px}
+
+@media (max-width:768px){
+  .petition{grid-template-columns:1fr}
+}
