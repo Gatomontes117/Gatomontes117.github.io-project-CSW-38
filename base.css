@@ -1,0 +1,25 @@
+:root{
+  --ink:#1b1b1f; --paper:#fff; --soft:#e9e8ee; --yellow:#ffff00;
+  --red:#d11a1a; --blue:#0000ee; --petition:#1976d2;
+  --display:"DM Serif Display", Georgia, serif;
+  --body:"Inter", system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6}
+h1,h2{font-family:var(--display);font-weight:400;line-height:1.1;letter-spacing:-.01em}
+img{max-width:100%;height:auto;display:block}
+
+.site-header{position:sticky;top:0;z-index:10;display:flex;flex-wrap:wrap;align-items:center;
+  gap:1rem 3rem;padding:1rem 1.5rem;background:linear-gradient(90deg,#0b0b0e,#2a1218 90%,#0b0b0e);color:var(--yellow)}
+.site-header nav{display:flex;flex-wrap:wrap;gap:1rem 2rem}
+.site-header a{color:var(--yellow);text-decoration:none;font-size:.95rem}
+.site-header a:hover,.site-header a[aria-current="page"]{text-decoration:underline;text-underline-offset:4px}
+.site-header a:focus-visible{outline:2px solid var(--yellow);outline-offset:3px}
+.site-title{margin:0;font-family:var(--display);font-size:1.05rem}
+
+.site-footer{padding:1.5rem;text-align:center;background:#0b0b0e;color:#ddd;font-size:.9rem}
+.site-footer p{margin:0}
+
+@media (max-width:768px){
+  .site-header{flex-direction:column;align-items:flex-start;gap:.5rem}
+}
